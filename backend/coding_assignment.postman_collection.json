@@ -1,0 +1,18 @@
+{
+	"info": {
+		"_postman_id": "40649a7b-829c-484c-a758-3dbe5a8c8d33",
+		"name": "coding_assignment",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "38062651"
+	},
+	"item": [
+		{
+			"name": "ask",
+			"request": {
+				"method": "POST",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}

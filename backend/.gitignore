@@ -1,0 +1,13 @@
+# Environment variables
+.env
+
+# Logs
+*.log
+logger_file.log
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+
